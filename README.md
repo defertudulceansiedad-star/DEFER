@@ -1,2 +1,0 @@
-# DEFER
-Catalogo de dulces
